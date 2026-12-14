@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This template is retired.** [Fresh App Factory](https://fresh-app.github.io/) no longer updates this repository, and the repository is archived.
+>
+> For a fresh Astro project, use [fresh-astro-project](https://github.com/fresh-app/fresh-astro-project) instead. See [fresh-app.github.io](https://fresh-app.github.io/) for all current templates.
+
 # Astro Starter Kit: Minimal
 
 ```
